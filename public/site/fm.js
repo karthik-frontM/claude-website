@@ -10,7 +10,7 @@
   (function () {
     var center = $('#nav-center'), drawer = $('#drawer-body');
     if (!center) return;
-    var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+    var page = (location.pathname.replace(/\/$/, '') || '/').toLowerCase();
     FM.NAV.forEach(function (item) {
       var hasMenu = !!(item.menu && item.menu.items && item.menu.items.length);
       var href = item.href || null;
@@ -289,7 +289,7 @@
       var dek = todo(b.dek) ? '<p class="bc-pending">Summary coming soon</p>' : '<p>' + b.dek + '</p>';
       var link = !todo(b.url)
         ? '<a class="bc-link" href="' + b.url + '" target="_blank" rel="noopener">Read article ' + arrow + '</a>'
-        : '<a class="bc-link" href="blogs.html">View in Blogs ' + arrow + '</a>';
+        : '<a class="bc-link" href="/blogs">View in Blogs ' + arrow + '</a>';
       return '<article class="blog-card" style="--cc:' + ty.c + '">' + media +
         '<div class="bc-body"><div class="bc-cat">' + cat + '</div>' +
         '<h4>' + b.title + '</h4>' + dek + link + '</div></article>';

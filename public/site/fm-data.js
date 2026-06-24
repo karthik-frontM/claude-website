@@ -37,12 +37,12 @@
        Solutions and Company open dropdowns. Solutions sub-pages are not built yet —
        their links are placeholders (#) pending the Solutions page (Change Queue item 04). */
     NAV: [
-      { label: 'Home',      href: 'index.html' },
-      { label: 'Platform',  href: 'platform.html' },
+      { label: 'Home',      href: '/' },
+      { label: 'Platform',  href: '/platform' },
       { label: 'Solutions', menu: { items: [
-        ['By Department', 'solutions-by-department.html'],
-        ['By Module', 'solutions-by-module.html'],
-        ['By Industry', 'solutions-by-industry.html'],
+        ['By Department', '/solutions-by-department'],
+        ['By Module', '/solutions-by-module'],
+        ['By Industry', '/solutions-by-industry'],
         ['By Plan']
       ] } },
       /* Community: no FrontM page — clicking opens an interstitial that hands off to onship.com */
@@ -51,18 +51,18 @@
         logo: '/assets/logos/onship/onship-logo-placeholder.png'
       } },
       /* Resources: parent dropdown → Blogs + Newsletter (24 Jun; supersedes the single-link
-         hub). Blogs is the repurposed page (blogs.html, type=='blog' only). The 6 News entries
-         stay in FM.RESOURCES as parked data but are not surfaced in nav, blogs.html, or the
+         hub). Blogs is the repurposed page (/blogs, type=='blog' only). The 6 News entries
+         stay in FM.RESOURCES as parked data but are not surfaced in nav, /blogs, or the
          homepage carousel. */
       { label: 'Resources', menu: { items: [
-        ['Blogs', 'blogs.html'],
-        ['Newsletter', 'newsletter.html']
+        ['Blogs', '/blogs'],
+        ['Newsletter', '/newsletter']
       ] } },
       { label: 'Company', menu: { items: [
-        ['About Us',     'about.html'],
-        ['Contact Us',   'contact.html'],
-        ['We Are Hiring', 'hiring.html'],
-        ['Legal',         'legal.html']
+        ['About Us',     '/about'],
+        ['Contact Us',   '/contact'],
+        ['We Are Hiring', '/hiring'],
+        ['Legal',         '/legal']
       ] } }
     ],
 
